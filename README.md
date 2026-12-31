@@ -1,6 +1,9 @@
 # RumboLink
 
-Página pública de soporte y política de privacidad de la app RumboLink para iPhone.
+La web de RumboLink está en https://rumbolink.com
 
-- Soporte: https://ivalenzuelan.github.io/rumbolink/
-- Privacidad: https://ivalenzuelan.github.io/rumbolink/privacidad/
+- Ayuda: https://rumbolink.com/soporte/
+- Privacidad (iPhone): https://rumbolink.com/privacidad/
+- Contacto: support@rumbolink.com
+
+Esta página antigua solo lleva a la nueva.
